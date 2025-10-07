@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "demo-mcp": {
+      "command": "dotnet",
+      "args": ["C:\\Projects\\VisAI-main\\demo-mcp\\bin\\Debug\\net9.0\\demo-mcp.dll"]
+    },
+    "SampleMcpServer": {
+      "command": "dotnet",
+      "args": ["run", "--project", "C:\\Projects\\SampleMcpServer"]
+    }
+  }
+}
